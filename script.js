@@ -130,13 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Typing Animation
-    const text = `Hi, I'm M. Aliul Siddique Antor, a final-year undergraduate student pursuing a BSc in Computer Science and Engineering at BRAC University in Bangladesh.
-
-I'm passionate about technology and have a strong foundation in full-stack web development, particularly with the MERN stack (MongoDB, Express.js, React, Node.js). I'm eager to work on MERN-based projects and continue growing as a developer.
-
-Currently, I'm diving into Machine Learning and Android development using Kotlin, and I've also completed my undergraduate thesis in Machine Learning. Beyond coding, I'm a curious learner and a tech enthusiast who enjoys reading and writing in my free time.
-
-I'm always looking for opportunities to collaborate, learn, and contribute to impactful tech projects.`;
+    const text = `I'm Antor, a Computer Science and Engineering graduate from BRAC University in Dhaka, currently focused on Android development with Kotlin and Android Studio. I enjoy working through the details of an app, from layouts and resources to build and manifest configuration, and I like fixing errors until it runs the way it should. Alongside Android, I build web applications with React.js, Node.js, Express.js and MongoDB, write Python and C++, and explore AI by running large language models locally. I'm the first author of a research paper on forecasting CO2 emissions, published on IEEE Xplore and accepted at ISCAIE 2026 in Malaysia, which I attended, and I spent four years in the BRAC University Computer Club, rising to Assistant Director. Outside of code, I write poems and short stories in Bangla and English on my page, Poems Haat. I learn quickly, and I'm looking for a team where I can keep growing as an Android developer.`;
     const typingText = document.querySelector('.typing-text');
     let index = 0;
 
