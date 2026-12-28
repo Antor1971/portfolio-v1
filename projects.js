@@ -113,8 +113,8 @@ document.addEventListener('DOMContentLoaded', () => {
         projectCards.forEach(card => {
             card.style.cursor = 'pointer';
             card.addEventListener('click', function(e) {
-                // Only show modal if not clicking on github link
-                if (!e.target.closest('.github-link')) {
+                // Keep external card actions from opening the project modal.
+                if (!e.target.closest('.github-link, .research-action')) {
                     showModal(this);
                 }
             });

@@ -499,6 +499,31 @@ h2 {
     text-shadow: 0 0 10px var(--hover-glow-intense);
 }
 
+.research-card-actions {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    z-index: 10;
+}
+
+.research-card-actions .github-link,
+.research-card-actions .research-action {
+    position: static;
+    color: var(--text-color);
+    font-size: 24px;
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.research-card-actions .research-action:hover {
+    color: var(--hover-color);
+    transform: scale(1.2) translateY(-2px);
+    text-shadow: 0 0 10px var(--hover-glow-intense);
+}
+
 /* Project Subsections */
 .project-subsection {
     margin-bottom: 80px;
