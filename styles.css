@@ -1385,6 +1385,56 @@ h1, .logo {
 }
 
 /* Modal GitHub Link */
+.modal-project-actions {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    display: flex;
+    gap: 12px;
+    z-index: 20;
+}
+
+.modal-project-actions .modal-github-link {
+    position: static;
+}
+
+.modal-research-link {
+    display: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3291ff 0%, #00ff8c 100%);
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 18px rgba(50, 145, 255, 0.18), 0 0 0 2px rgba(0,255,140,0.08);
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+
+.modal-content.research-modal .modal-research-link {
+    display: flex;
+}
+
+.modal-research-link i {
+    font-size: 1.3em;
+    color: #fff;
+    transition: transform 0.3s cubic-bezier(0.4,0,0.2,1), color 0.3s;
+}
+
+.modal-research-link:hover {
+    background: linear-gradient(135deg, #00ff8c 0%, #3291ff 100%);
+    color: #1a1a1a;
+    box-shadow: 0 8px 28px rgba(0,255,140,0.18), 0 0 0 4px rgba(50,145,255,0.12);
+    transform: translateY(-2px) scale(1.08);
+}
+
+.modal-research-link:hover i {
+    color: #3291ff;
+    transform: rotate(-20deg) scale(1.18);
+    text-shadow: 0 0 10px #00ff8c;
+}
+
 .modal-github-link {
     position: absolute;
     left: 24px;
@@ -1452,6 +1502,15 @@ h1, .logo {
         width: 40px;
         height: 40px;
         font-size: 1.1em;
+    }
+    .modal-project-actions {
+        left: 12px;
+        bottom: 12px;
+        gap: 10px;
+    }
+    .modal-research-link {
+        width: 40px;
+        height: 40px;
     }
 }
 

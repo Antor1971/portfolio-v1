@@ -94,11 +94,19 @@ document.addEventListener('DOMContentLoaded', () => {
             const description = card.querySelector('p').textContent;
             const image = card.querySelector('.project-image').src;
             const githubLink = card.querySelector('.github-link').href;
+            const researchActions = card.querySelector('.research-card-actions');
+            const modalContent = modal.querySelector('.modal-content');
 
             modal.querySelector('.modal-title').textContent = title;
             modal.querySelector('.modal-description').textContent = description;
             modal.querySelector('.modal-image').src = image;
             modal.querySelector('.modal-github-link').href = githubLink;
+            modalContent.classList.toggle('research-modal', Boolean(researchActions));
+
+            if (researchActions) {
+                modal.querySelector('.modal-pdf-link').href = researchActions.querySelector('.research-pdf-link').href;
+                modal.querySelector('.modal-doi-link').href = researchActions.querySelector('.research-doi-link').href;
+            }
 
             modal.classList.add('active');
             document.body.style.overflow = 'hidden';
